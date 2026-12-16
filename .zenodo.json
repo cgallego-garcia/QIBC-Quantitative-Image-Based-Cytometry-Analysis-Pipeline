@@ -1,0 +1,38 @@
+{
+  "title": "QIBC: Quantitative Image-Based Cytometry Analysis Pipeline for Fiji/ImageJ",
+  "upload_type": "software",
+  "description": "<p>Automated Fiji/ImageJ workflow for quantitative image-based cytometry (QIBC). Nuclei are segmented with Cellpose and each cell is classified according to the fluorescence intensity of its markers (e.g. EdU and γH2AX). The pipeline supports single-plane images and z-stacks and exports per-cell measurements for downstream analysis.</p><p>Developed at the Advanced Light Microscopy Facility (SMOA) of the Centro de Biología Molecular Severo Ochoa (CSIC-UAM) for the image analysis carried out in Martín-Vírgala et al., Sci. Adv. 2026 (doi:10.1126/sciadv.adz6211).</p>",
+  "creators": [
+    {
+      "name": "Gallego-Garcia, Carlos",
+      "affiliation": "Centro de Biología Molecular Severo Ochoa (CSIC-UAM); Universidad Francisco de Vitoria",
+      "orcid": "0000-0002-2766-3811"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "v1.0.1",
+  "language": "eng",
+  "keywords": [
+    "Fiji",
+    "ImageJ",
+    "image analysis",
+    "quantitative image-based cytometry",
+    "QIBC",
+    "Cellpose",
+    "fluorescence microscopy",
+    "DNA replication"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/cgallego-garcia/QIBC-Quantitative-Image-Based-Cytometry-Analysis-Pipeline",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.1126/sciadv.adz6211",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}
